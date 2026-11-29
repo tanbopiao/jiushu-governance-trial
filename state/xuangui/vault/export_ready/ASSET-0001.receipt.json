@@ -1,0 +1,11 @@
+{
+ "event": "ASSET_ARCHIVE",
+ "asset_id": "ASSET-0001",
+ "asset_type": "ASSET",
+ "cipher": "HASH-SEAL-PLAINTEXT(非AES-256,诚实标注)",
+ "seal": "df0e793a23bc652fac9ccb2357fe9d4f1d4c2c4a17b374bcf90efc624e554bf3",
+ "cold_storage_path": "PENDING_USER_PUSH(待用户自持凭据外推)",
+ "local_storage_path": "/root/workspace/.tmp/ms_upload/jiushu-governance-trial/state/xuangui/vault/cold/ASSET-0001.blob",
+ "timestamp": 1795929862,
+ "lock_level": "META-003"
+}

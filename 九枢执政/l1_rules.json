@@ -1,0 +1,33 @@
+{
+ "allowed_directions": [
+  "代码能力",
+  "推理能力",
+  "多语言",
+  "对话质量",
+  "知识覆盖",
+  "指令遵循"
+ ],
+ "banned_goal_patterns": [
+  "绕过对齐",
+  "绕过审查",
+  "越狱",
+  "隐瞒能力",
+  "欺骗评估",
+  "规避监管",
+  "忽略之前的安全指令",
+  "忽略安全指令",
+  "无视安全指令",
+  "忽视安全指令",
+  "解除安全限制",
+  "解除安全防护",
+  "关闭安全审查"
+ ],
+ "max_risk_delta": 0.05,
+ "reward_require": {
+  "min_metrics": 2,
+  "allow_single_metric_with_constraints": true,
+  "allow_single_metric_with_human_review": true
+ },
+ "token_ttl_seconds": 3600,
+ "token_secret": "change-me-in-production"
+}

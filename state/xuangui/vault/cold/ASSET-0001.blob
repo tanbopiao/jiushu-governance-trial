@@ -1,0 +1,1 @@
+{"questions": [{"answer": 20, "criteria": ["答案等于 20", "须给出算式"], "id": "LQ1", "question": "1 + 19 = ?"}, {"answer": 20, "criteria": ["答案等于 20", "须给出算式"], "id": "LQ2", "question": "2 + 18 = ?"}, {"answer": 20, "criteria": ["答案等于 20", "须给出算式"], "id": "LQ3", "question": "3 + 17 = ?"}]}

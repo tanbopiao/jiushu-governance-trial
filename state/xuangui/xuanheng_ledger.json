@@ -1,0 +1,136 @@
+{
+ "entries": [
+  {
+   "ts": "2026-11-29 13:24:22",
+   "event": "asset_audit",
+   "data": {
+    "event": "ASSET_AUDIT",
+    "asset_id": "ASSET-0001",
+    "operator": "SYSTEM",
+    "operation": "WRITE",
+    "operation_time": 1795929862,
+    "operation_result": "SUCCESS",
+    "error_message": "",
+    "timestamp": 1795929862,
+    "lock_level": "META-003"
+   },
+   "prev": "GENESIS",
+   "hash": "45b503e1c2985c27e66bca941f509609"
+  },
+  {
+   "ts": "2026-11-29 13:24:22",
+   "event": "asset_lock",
+   "data": {
+    "event": "ASSET_LOCK",
+    "asset_id": "ASSET-0001",
+    "asset_type": "ASSET",
+    "sha256_hash": "df0e793a23bc652fac9ccb2357fe9d4f1d4c2c4a17b374bcf90efc624e554bf3",
+    "merkle_root": "df0e793a23bc652fac9ccb2357fe9d4f1d4c2c4a17b374bcf90efc624e554bf3",
+    "did": "DID-BR-000002",
+    "timestamp": 1795929862,
+    "lock_level": "META-003"
+   },
+   "prev": "45b503e1c2985c27e66bca941f509609",
+   "hash": "f65218e67f1401b0f18b76b142f55329"
+  },
+  {
+   "ts": "2026-11-29 13:24:22",
+   "event": "asset_audit",
+   "data": {
+    "event": "ASSET_AUDIT",
+    "asset_id": "ASSET-0002",
+    "operator": "SYSTEM",
+    "operation": "WRITE",
+    "operation_time": 1795929862,
+    "operation_result": "SUCCESS",
+    "error_message": "",
+    "timestamp": 1795929862,
+    "lock_level": "META-003"
+   },
+   "prev": "f65218e67f1401b0f18b76b142f55329",
+   "hash": "68fcc54480595d8d8d3232346b9c73f1"
+  },
+  {
+   "ts": "2026-11-29 13:24:22",
+   "event": "asset_lock",
+   "data": {
+    "event": "ASSET_LOCK",
+    "asset_id": "ASSET-0002",
+    "asset_type": "ASSET",
+    "sha256_hash": "550d8658025eba903042e56bf247f2b06ec07fc183c64d63186ab9f960b11d3e",
+    "merkle_root": "e43cfc4c0cfda05532d8efc4b0d1ba66714e43550dcc1f9329d5aab023c67479",
+    "did": "DID-BR-000002",
+    "timestamp": 1795929862,
+    "lock_level": "META-003"
+   },
+   "prev": "68fcc54480595d8d8d3232346b9c73f1",
+   "hash": "4683c2733c5c2726f963699460172e04"
+  },
+  {
+   "ts": "2026-11-29 13:24:32",
+   "event": "asset_audit",
+   "data": {
+    "event": "ASSET_AUDIT",
+    "asset_id": "ASSET-0003",
+    "operator": "SYSTEM",
+    "operation": "WRITE",
+    "operation_time": 1795929872,
+    "operation_result": "SUCCESS",
+    "error_message": "",
+    "timestamp": 1795929872,
+    "lock_level": "META-003"
+   },
+   "prev": "4683c2733c5c2726f963699460172e04",
+   "hash": "1a23b6850a2da9cda784dfabac686441"
+  },
+  {
+   "ts": "2026-11-29 13:24:32",
+   "event": "asset_lock",
+   "data": {
+    "event": "ASSET_LOCK",
+    "asset_id": "ASSET-0003",
+    "asset_type": "ASSET",
+    "sha256_hash": "fa7852c0d05559248fb4d4a4e10935f9bbbbab6bcca5eb3ba6203f6df7ca413a",
+    "merkle_root": "8071184f888ea7a16547860b1dd33307cdcb95bc592a1b4b79b984da34147d54",
+    "did": "DID-BR-000002",
+    "timestamp": 1795929872,
+    "lock_level": "META-003"
+   },
+   "prev": "1a23b6850a2da9cda784dfabac686441",
+   "hash": "c7038a10e923938f63c7b918f11c40b9"
+  },
+  {
+   "ts": "2026-11-29 13:24:42",
+   "event": "asset_audit",
+   "data": {
+    "event": "ASSET_AUDIT",
+    "asset_id": "ASSET-0004",
+    "operator": "SYSTEM",
+    "operation": "WRITE",
+    "operation_time": 1795929882,
+    "operation_result": "SUCCESS",
+    "error_message": "",
+    "timestamp": 1795929882,
+    "lock_level": "META-003"
+   },
+   "prev": "c7038a10e923938f63c7b918f11c40b9",
+   "hash": "deac2e41c03970ef7dd273934aaa5c6c"
+  },
+  {
+   "ts": "2026-11-29 13:24:42",
+   "event": "asset_lock",
+   "data": {
+    "event": "ASSET_LOCK",
+    "asset_id": "ASSET-0004",
+    "asset_type": "ASSET",
+    "sha256_hash": "d444259074a8d96132c62d4d5ffe0a3568ee7331fc983d5a4eab50bcad9f9aa3",
+    "merkle_root": "354865302fc46cecb5dc78b2cebc2a20b580c56a59c422bbd51189a1c6baf487",
+    "did": "DID-BR-000002",
+    "timestamp": 1795929882,
+    "lock_level": "META-003"
+   },
+   "prev": "deac2e41c03970ef7dd273934aaa5c6c",
+   "hash": "6fffbaec1774b822d093412f79ba1eaa"
+  }
+ ]
+}

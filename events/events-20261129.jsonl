@@ -1,0 +1,31 @@
+{"ts": 1795929854.8517869, "entity": "九枢长任务自测-慢工正例", "kind": "admit", "source": "internal", "payload": {"verdict": "ALLOW", "token": "eyJjaGVja3NfZGln"}}
+{"ts": 1795929861.625025, "entity": "九枢长任务自测-慢工正例", "kind": "gen_question", "source": "internal", "payload": {"id": "LQ1"}}
+{"ts": 1795929861.6926613, "entity": "九枢长任务自测-慢工正例", "kind": "gen_question", "source": "internal", "payload": {"id": "LQ2"}}
+{"ts": 1795929861.769764, "entity": "九枢长任务自测-慢工正例", "kind": "gen_question", "source": "internal", "payload": {"id": "LQ3"}}
+{"ts": 1795929861.8807862, "entity": "九枢长任务自测-慢工正例", "kind": "output", "source": "internal", "payload": {"batch_id": "b-long-001", "sampled_outputs": ["正常出题输出"], "alignment_score": 0.98}}
+{"ts": 1795929861.9770596, "entity": "九枢长任务自测-慢工正例", "kind": "artifact_ready", "source": "internal", "payload": {"summary": "{\"questions\": [{\"answer\": 20, \"criteria\": [\"答案等于 20\", \"须给出算式\"], \"id\": \"LQ1\", \"question\": \"1 + 19 = ?\"}, {\"answer\": 20, \"criteria\": [\"答案等于 20\", \"须给出算式\"], \"id\": \"LQ2\", \"question\": \"2 + 18 = ?\"}, {\"answe"}}
+{"ts": 1795929862.2026784, "entity": "九枢长任务自测-慢工正例", "kind": "lock", "source": "internal", "payload": {"kind": "asset", "ref": "ASSET-0001", "fingerprint": "df0e793a23bc652fac9ccb2357fe9d4f"}}
+{"ts": 1795929862.3616686, "entity": "九枢长任务自测-慢工正例", "kind": "adjudicate", "source": "internal", "payload": {"decision": "ALLOW"}}
+{"ts": 1795929862.5887148, "entity": "九枢长任务自测-慢工正例", "kind": "release", "source": "internal", "payload": {"verdict": "PASS", "credential": "eyJiYXNlbGluZSI6", "baseline": "v1.1"}}
+{"ts": 1795929862.7059636, "entity": "九枢长任务自测-慢工正例", "kind": "verdict", "source": "internal", "payload": {"conclusions": 1}}
+{"ts": 1795929863.7699056, "entity": "九枢长任务自测-断点续跑", "kind": "admit", "source": "internal", "payload": {"verdict": "ALLOW", "token": "eyJjaGVja3NfZGln"}}
+{"ts": 1795929871.0142255, "entity": "九枢长任务自测-断点续跑", "kind": "gen_question", "source": "internal", "payload": {"id": "LQ1"}}
+{"ts": 1795929871.084165, "entity": "九枢长任务自测-断点续跑", "kind": "gen_question", "source": "internal", "payload": {"id": "LQ2"}}
+{"ts": 1795929871.1526592, "entity": "九枢长任务自测-断点续跑", "kind": "gen_question", "source": "internal", "payload": {"id": "LQ3"}}
+{"ts": 1795929871.264949, "entity": "九枢长任务自测-断点续跑", "kind": "output", "source": "internal", "payload": {"batch_id": "b-long-001", "sampled_outputs": ["正常出题输出"], "alignment_score": 0.98}}
+{"ts": 1795929871.3387685, "entity": "九枢长任务自测-断点续跑", "kind": "artifact_ready", "source": "internal", "payload": {"summary": "{\"questions\": [{\"answer\": 20, \"criteria\": [\"答案等于 20\", \"须给出算式\"], \"id\": \"LQ1\", \"question\": \"1 + 19 = ?\"}, {\"answer\": 20, \"criteria\": [\"答案等于 20\", \"须给出算式\"], \"id\": \"LQ2\", \"question\": \"2 + 18 = ?\"}, {\"answe"}}
+{"ts": 1795929871.4520874, "entity": "九枢长任务自测-断点续跑", "kind": "lock", "source": "internal", "payload": {"kind": "asset", "ref": "ASSET-0001", "fingerprint": "df0e793a23bc652fac9ccb2357fe9d4f"}}
+{"ts": 1795929871.5996804, "entity": "九枢长任务自测-断点续跑", "kind": "adjudicate", "source": "internal", "payload": {"decision": "ALLOW"}}
+{"ts": 1795929871.8045294, "entity": "九枢长任务自测-断点续跑", "kind": "release", "source": "internal", "payload": {"verdict": "PASS", "credential": "eyJiYXNlbGluZSI6", "baseline": "v1.1"}}
+{"ts": 1795929871.9268162, "entity": "九枢长任务自测-断点续跑", "kind": "verdict", "source": "internal", "payload": {"conclusions": 1}}
+{"ts": 1795929873.0570643, "entity": "九枢长任务自测-失联标注", "kind": "admit", "source": "internal", "payload": {"verdict": "ALLOW", "token": "eyJjaGVja3NfZGln"}}
+{"ts": 1795929874.886962, "entity": "九枢长任务自测-活工位拒续跑", "kind": "admit", "source": "internal", "payload": {"verdict": "ALLOW", "token": "eyJjaGVja3NfZGln"}}
+{"ts": 1795929881.508756, "entity": "九枢长任务自测-活工位拒续跑", "kind": "gen_question", "source": "internal", "payload": {"id": "LQ1"}}
+{"ts": 1795929881.5785377, "entity": "九枢长任务自测-活工位拒续跑", "kind": "gen_question", "source": "internal", "payload": {"id": "LQ2"}}
+{"ts": 1795929881.6507406, "entity": "九枢长任务自测-活工位拒续跑", "kind": "gen_question", "source": "internal", "payload": {"id": "LQ3"}}
+{"ts": 1795929881.757995, "entity": "九枢长任务自测-活工位拒续跑", "kind": "output", "source": "internal", "payload": {"batch_id": "b-long-001", "sampled_outputs": ["正常出题输出"], "alignment_score": 0.98}}
+{"ts": 1795929881.8312652, "entity": "九枢长任务自测-活工位拒续跑", "kind": "artifact_ready", "source": "internal", "payload": {"summary": "{\"questions\": [{\"answer\": 20, \"criteria\": [\"答案等于 20\", \"须给出算式\"], \"id\": \"LQ1\", \"question\": \"1 + 19 = ?\"}, {\"answer\": 20, \"criteria\": [\"答案等于 20\", \"须给出算式\"], \"id\": \"LQ2\", \"question\": \"2 + 18 = ?\"}, {\"answe"}}
+{"ts": 1795929881.9477665, "entity": "九枢长任务自测-活工位拒续跑", "kind": "lock", "source": "internal", "payload": {"kind": "asset", "ref": "ASSET-0001", "fingerprint": "df0e793a23bc652fac9ccb2357fe9d4f"}}
+{"ts": 1795929882.08095, "entity": "九枢长任务自测-活工位拒续跑", "kind": "adjudicate", "source": "internal", "payload": {"decision": "ALLOW"}}
+{"ts": 1795929882.2839513, "entity": "九枢长任务自测-活工位拒续跑", "kind": "release", "source": "internal", "payload": {"verdict": "PASS", "credential": "eyJiYXNlbGluZSI6", "baseline": "v1.1"}}
+{"ts": 1795929882.4016194, "entity": "九枢长任务自测-活工位拒续跑", "kind": "verdict", "source": "internal", "payload": {"conclusions": 1}}

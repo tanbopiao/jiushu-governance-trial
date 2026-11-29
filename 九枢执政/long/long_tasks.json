@@ -1,0 +1,68 @@
+{
+ "jobs": [
+  {
+   "task_id": "LT-0001",
+   "name": "九枢长任务自测-慢工正例",
+   "source": "in-process",
+   "status": "DONE",
+   "submitted_at": 1795929854.204372,
+   "heartbeat": 1795929862.9885933,
+   "ckpt_step": "verify",
+   "progress": "7/7",
+   "timeout": 30.0,
+   "asset_ref": "ASSET-0001",
+   "report_ref": "ASSET-0002",
+   "error": "",
+   "finished_at": 1795929863.01025,
+   "pid": 8990
+  },
+  {
+   "task_id": "LT-0002",
+   "name": "九枢长任务自测-断点续跑",
+   "source": "in-process",
+   "status": "DONE",
+   "submitted_at": 1795929863.12382,
+   "heartbeat": 1795929872.1723123,
+   "ckpt_step": "verify",
+   "progress": "7/7",
+   "timeout": 30.0,
+   "asset_ref": "ASSET-0001",
+   "report_ref": "ASSET-0003",
+   "error": "",
+   "finished_at": 1795929872.1940212,
+   "pid": 9047
+  },
+  {
+   "task_id": "LT-0003",
+   "name": "九枢长任务自测-失联标注",
+   "source": "in-process",
+   "status": "INTERRUPTED",
+   "submitted_at": 1795929872.488323,
+   "heartbeat": 1794929873.1449728,
+   "ckpt_step": "admit",
+   "progress": "1/7",
+   "timeout": 30.0,
+   "asset_ref": "",
+   "report_ref": "",
+   "error": "工位失联：心跳逾 600s，可 resume 断点续跑",
+   "finished_at": null,
+   "pid": 9116
+  },
+  {
+   "task_id": "LT-0004",
+   "name": "九枢长任务自测-活工位拒续跑",
+   "source": "in-process",
+   "status": "DONE",
+   "submitted_at": 1795929874.3063827,
+   "heartbeat": 1795929882.6500878,
+   "ckpt_step": "verify",
+   "progress": "7/7",
+   "timeout": 30.0,
+   "asset_ref": "ASSET-0001",
+   "report_ref": "ASSET-0004",
+   "error": "",
+   "finished_at": 1795929882.6719334,
+   "pid": 9122
+  }
+ ]
+}

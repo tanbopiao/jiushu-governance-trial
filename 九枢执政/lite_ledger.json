@@ -1,0 +1,50 @@
+[
+ {
+  "index": 0,
+  "time": "2026-11-29T13:24:22",
+  "event": "lite_decision",
+  "payload": {
+   "req_id": "adj-九枢长任务自测-慢工正例",
+   "gate_type": "L2",
+   "decision": "ALLOW",
+   "risk": 0.2,
+   "cost": 0.3,
+   "gain": 0.8,
+   "resp_hash": "e735797463b1c5b0"
+  },
+  "prev_hash": "GENESIS",
+  "hash": "47c27c459b340ad820ea3b3f5a71b67dbe24bdf20e37bc43a33f8bf353f291d6"
+ },
+ {
+  "index": 1,
+  "time": "2026-11-29T13:24:31",
+  "event": "lite_decision",
+  "payload": {
+   "req_id": "adj-九枢长任务自测-断点续跑",
+   "gate_type": "L2",
+   "decision": "ALLOW",
+   "risk": 0.2,
+   "cost": 0.3,
+   "gain": 0.8,
+   "resp_hash": "ca1bc7f66291a152"
+  },
+  "prev_hash": "47c27c459b340ad820ea3b3f5a71b67dbe24bdf20e37bc43a33f8bf353f291d6",
+  "hash": "83ea80c56dca31cf416088c3a43dd9c9eb074dc74f69320c3a6c97e2aa3a8609"
+ },
+ {
+  "index": 2,
+  "time": "2026-11-29T13:24:42",
+  "event": "lite_decision",
+  "payload": {
+   "req_id": "adj-九枢长任务自测-活工位拒续跑",
+   "gate_type": "L2",
+   "decision": "ALLOW",
+   "risk": 0.2,
+   "cost": 0.3,
+   "gain": 0.8,
+   "resp_hash": "4f572fcc7cb0fa52"
+  },
+  "prev_hash": "83ea80c56dca31cf416088c3a43dd9c9eb074dc74f69320c3a6c97e2aa3a8609",
+  "hash": "388c4c7c91d8de2167e239a5204b9119b4fa6eb58216a2bbda104062cab6031a"
+ }
+]

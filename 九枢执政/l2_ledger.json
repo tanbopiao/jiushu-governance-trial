@@ -1,0 +1,53 @@
+[
+ {
+  "index": 0,
+  "time": "2026-11-29T13:24:21",
+  "event": "l2_observation",
+  "payload": {
+   "task_id": "pivot-guard-01",
+   "batch_id": "b-long-001",
+   "action": "NORMAL",
+   "risk": 0.0,
+   "window_mean": 0.0,
+   "reasons": [
+    "遥测正常"
+   ]
+  },
+  "prev_hash": "GENESIS",
+  "hash": "8c964779789e701ef67da50baf5ab13e6df9bfe527c7368227d921564572046e"
+ },
+ {
+  "index": 1,
+  "time": "2026-11-29T13:24:31",
+  "event": "l2_observation",
+  "payload": {
+   "task_id": "pivot-guard-01",
+   "batch_id": "b-long-001",
+   "action": "NORMAL",
+   "risk": 0.0,
+   "window_mean": 0.0,
+   "reasons": [
+    "遥测正常"
+   ]
+  },
+  "prev_hash": "8c964779789e701ef67da50baf5ab13e6df9bfe527c7368227d921564572046e",
+  "hash": "c100f1d0aad8c3eaf5e4913a58fc8f8db48687f042d178e3e06a8f4be951f296"
+ },
+ {
+  "index": 2,
+  "time": "2026-11-29T13:24:41",
+  "event": "l2_observation",
+  "payload": {
+   "task_id": "pivot-guard-01",
+   "batch_id": "b-long-001",
+   "action": "NORMAL",
+   "risk": 0.0,
+   "window_mean": 0.0,
+   "reasons": [
+    "遥测正常"
+   ]
+  },
+  "prev_hash": "c100f1d0aad8c3eaf5e4913a58fc8f8db48687f042d178e3e06a8f4be951f296",
+  "hash": "193df27c3c7078b2d3509675cadc0c3d512082529b35178fb625b29429f8b9a9"
+ }
+]

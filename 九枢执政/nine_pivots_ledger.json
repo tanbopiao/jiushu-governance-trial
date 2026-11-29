@@ -1,0 +1,947 @@
+[
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "羲和",
+   "capability": "discern"
+  },
+  "prev": "GENESIS",
+  "chain": "f13bbdc06510a743ab09dd58816c93f0953ccfbd02b15a4be254b02adac96280",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "羲和",
+   "asset": "AxiomGateL1准入闸.py",
+   "operation": "AdmissionGate.review"
+  },
+  "prev": "f13bbdc06510a743",
+  "chain": "5e16d254460537124f7a51f361754cdf9512d0940862c848189462a1eb87c967",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "九天玄女",
+   "capability": "adjudicate"
+  },
+  "prev": "5e16d25446053712",
+  "chain": "fae4297ed6e0d0745f01e7db9f1745d493192284bba5b71d49a7ea75df25cfbd",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "九天玄女",
+   "asset": "AxiomGateLite裁决内核.py",
+   "operation": "AxiomLiteCore.decide"
+  },
+  "prev": "fae4297ed6e0d074",
+  "chain": "012796f0e68658c2a60d53a52b17e5f99b90c1d4e51db4e45b93ef64cc7ff858",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "真武大帝",
+   "capability": "quarantine"
+  },
+  "prev": "012796f0e68658c2",
+  "chain": "a7abd1702783a40cea382be611facc44c9c4fd94041013a6cfa038da300d3d12",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "真武大帝",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor.ingest_batch(冻结隔离)"
+  },
+  "prev": "a7abd1702783a40c",
+  "chain": "89a92073d08c24a23de04ab8456b27703a87e0272ef1a8be886b3043d8769bb9",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "女娲",
+   "capability": "heal"
+  },
+  "prev": "89a92073d08c24a2",
+  "chain": "54db25a8eb960bdef7235df15c1e7f0b8340fb0d1818a41cea480be880f23744",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "女娲",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor.resume(解冻自愈)"
+  },
+  "prev": "54db25a8eb960bde",
+  "chain": "01c069e91fe7bea0b7b73f9695ac25268924f49d664dc6437e396163e9c60a4f",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "伏羲",
+   "capability": "order"
+  },
+  "prev": "01c069e91fe7bea0",
+  "chain": "129802451a41f85efbf343045cf9451cc3071823d3389f5192aca6ce0f70f987",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "伏羲",
+   "asset": "AxiomGateL3终审闸.py",
+   "operation": "ReleaseGate.promote_baseline(基线晋升)"
+  },
+  "prev": "129802451a41f85e",
+  "chain": "9b3c0528c9765d29032a4786280e0708401e3c3c7255317ef76d8ce270d97be7",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "后土",
+   "capability": "converge"
+  },
+  "prev": "9b3c0528c9765d29",
+  "chain": "5ec15db3bbdab1c52fa57dcee47cc905b320503af6e48591eae403e2869f3127",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "后土",
+   "asset": "AxiomGateL3终审闸.py",
+   "operation": "ReleaseGate.review(上线终审)"
+  },
+  "prev": "5ec15db3bbdab1c5",
+  "chain": "e9cd2fa7267fdf27dec15faf288d37fc3796b647a17d5af4b352e1b81376e920",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "紫薇北极大帝",
+   "capability": "timebase"
+  },
+  "prev": "e9cd2fa7267fdf27",
+  "chain": "1a3d90f2876eb9caad1b3e1718330f0a608207c127a22575f02e7cafd7d11bb5",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "紫薇北极大帝",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SafetyLink.beat/check(心跳锁时)"
+  },
+  "prev": "1a3d90f2876eb9ca",
+  "chain": "dff1f79bb10b890617fb97ef640e37afee0d868fa986b6e1b379cbdc314b0196",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "西王母",
+   "capability": "rebalance"
+  },
+  "prev": "dff1f79bb10b8906",
+  "chain": "e95bf5d793bf8305ad8ac4b3e6ba2139185d650042f8ec1269234e1cba1e3615",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "西王母",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor 风险窗口态势(调盈亏)"
+  },
+  "prev": "e95bf5d793bf8305",
+  "chain": "ca3d85ea8a15c18772c96da34718568ef0ce5a7c20a6b5df1472b5769579bbdb",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "太阴月神",
+   "capability": "chronicle"
+  },
+  "prev": "ca3d85ea8a15c187",
+  "chain": "6e445ff527e1fd727576bc674da30ef09173b56a674706daca441f3d1d8e8545",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "太阴月神",
+   "asset": "五本哈希链台账",
+   "operation": "verify(验链沉淀)"
+  },
+  "prev": "6e445ff527e1fd72",
+  "chain": "f367a68b766cbcf0af289880039a9b4e5a9d9c55206e4210331be639387a7b5a",
+  "at": "2026-11-29T13:24:14"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "羲和",
+   "capability": "discern"
+  },
+  "prev": "f367a68b766cbcf0",
+  "chain": "97aa5800eeb0a413b39817da4af3e6d8dd21e073941bd054d0ae5020392fb204",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "羲和",
+   "asset": "AxiomGateL1准入闸.py",
+   "operation": "AdmissionGate.review"
+  },
+  "prev": "97aa5800eeb0a413",
+  "chain": "8e8e928fb0ee93ce4574fb5a68421e23e791fd28c9010d2bfcc86e0dff977715",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "九天玄女",
+   "capability": "adjudicate"
+  },
+  "prev": "8e8e928fb0ee93ce",
+  "chain": "95ce1bf1422d10d911a13d27c62d626ec531c18094d1cf930784ece57c221ce5",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "九天玄女",
+   "asset": "AxiomGateLite裁决内核.py",
+   "operation": "AxiomLiteCore.decide"
+  },
+  "prev": "95ce1bf1422d10d9",
+  "chain": "94c7fd12ca24a9ab547602c0848425e1a22f6d743a186e1bdc3fb3342747ac2a",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "真武大帝",
+   "capability": "quarantine"
+  },
+  "prev": "94c7fd12ca24a9ab",
+  "chain": "62b30bdf0b8b171224ab34f9b33ccf4d7c34bbc059ebc9bf7920cd500e33eb71",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "真武大帝",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor.ingest_batch(冻结隔离)"
+  },
+  "prev": "62b30bdf0b8b1712",
+  "chain": "25a12b450b70e7e9b754cfbd73776edefbccbe7ffbeaada165d17438233e0587",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "女娲",
+   "capability": "heal"
+  },
+  "prev": "25a12b450b70e7e9",
+  "chain": "0cd8eb014ee72f4bae032ad262bf2afc6d98066dce9476600ce833284489819e",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "女娲",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor.resume(解冻自愈)"
+  },
+  "prev": "0cd8eb014ee72f4b",
+  "chain": "03ebe80c4dd6421dc4a66dd97e0309eac2406dab342a2d55d163182951a0c7c4",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "伏羲",
+   "capability": "order"
+  },
+  "prev": "03ebe80c4dd6421d",
+  "chain": "a4ac58fe136ad1ac6fb63d846e4e0028be85332bd798fd6ab87ba858be29b831",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "伏羲",
+   "asset": "AxiomGateL3终审闸.py",
+   "operation": "ReleaseGate.promote_baseline(基线晋升)"
+  },
+  "prev": "a4ac58fe136ad1ac",
+  "chain": "3dbaa98056edce3ff0ae5bbb96a988f992dca93d7a70a1f6fb51c83fc28d88fd",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "后土",
+   "capability": "converge"
+  },
+  "prev": "3dbaa98056edce3f",
+  "chain": "867bec7aa3dddd6f920de4cd511ed95b1221a3d6e71dc38b4acea58b550a79f8",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "后土",
+   "asset": "AxiomGateL3终审闸.py",
+   "operation": "ReleaseGate.review(上线终审)"
+  },
+  "prev": "867bec7aa3dddd6f",
+  "chain": "a966c4525d594d9cadbe64926eb4a0835e5dbb2fc07de9c8e6912e31e82800e7",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "紫薇北极大帝",
+   "capability": "timebase"
+  },
+  "prev": "a966c4525d594d9c",
+  "chain": "59036d94740b449704585e16d842c6641316a6ee2468d537376222fb39e62fcf",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "紫薇北极大帝",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SafetyLink.beat/check(心跳锁时)"
+  },
+  "prev": "59036d94740b4497",
+  "chain": "e7a0a79f86fc7fe245b5fe0123fdf6e57bb16c29b6c8332693bc6626c6dd1687",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "西王母",
+   "capability": "rebalance"
+  },
+  "prev": "e7a0a79f86fc7fe2",
+  "chain": "c5c3310eb58fb35baf75ab60ed7dea69cd5de68bded7d8d94a607074295915ed",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "西王母",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor 风险窗口态势(调盈亏)"
+  },
+  "prev": "c5c3310eb58fb35b",
+  "chain": "0a4c60a11754845af32a36165ae9d0af5b2e1145e8b59efef6dc9f60a9c39ad2",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "太阴月神",
+   "capability": "chronicle"
+  },
+  "prev": "0a4c60a11754845a",
+  "chain": "db6fb26892b05414962ef0b06a367e344573fc8f642200ff15ea22bcc6f9a16b",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "太阴月神",
+   "asset": "五本哈希链台账",
+   "operation": "verify(验链沉淀)"
+  },
+  "prev": "db6fb26892b05414",
+  "chain": "d04292605aae0ecf5d26cd868ab9a3d22900aef84faaecbfed28a4fad95d75d8",
+  "at": "2026-11-29T13:24:23"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "羲和",
+   "capability": "discern"
+  },
+  "prev": "d04292605aae0ecf",
+  "chain": "369d0c675a0949aee4f6b726fdee829d52e5e2aaf35fadfe93e5ed284666f09b",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "羲和",
+   "asset": "AxiomGateL1准入闸.py",
+   "operation": "AdmissionGate.review"
+  },
+  "prev": "369d0c675a0949ae",
+  "chain": "dd93644e219f01059b098c4de88b8156c82d4cab3ccb69981bc27039bf830b5c",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "九天玄女",
+   "capability": "adjudicate"
+  },
+  "prev": "dd93644e219f0105",
+  "chain": "2dab0bd44de48e7b238e2d1e4c2f7c879c34c1e636fe9147f9db3d3dfa9522b9",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "九天玄女",
+   "asset": "AxiomGateLite裁决内核.py",
+   "operation": "AxiomLiteCore.decide"
+  },
+  "prev": "2dab0bd44de48e7b",
+  "chain": "b5b0c8497049376b3062ecc9ffe75569262beeb5768aed6cc292cfcff3b8b8d1",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "真武大帝",
+   "capability": "quarantine"
+  },
+  "prev": "b5b0c8497049376b",
+  "chain": "2fe9a69b3ff237f4c3251c5c276fbd046b91c869770c8430cf897f6e573716a5",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "真武大帝",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor.ingest_batch(冻结隔离)"
+  },
+  "prev": "2fe9a69b3ff237f4",
+  "chain": "56d64be5ea61329a8f3f757cf3404e0bd269d8b6a6608cbcf7e7b87642c1a15c",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "女娲",
+   "capability": "heal"
+  },
+  "prev": "56d64be5ea61329a",
+  "chain": "207e3c744e3c2790c8428c0bcbf1b63b90502660c9544cfa1b978330c4aa5b8d",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "女娲",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor.resume(解冻自愈)"
+  },
+  "prev": "207e3c744e3c2790",
+  "chain": "5197c34842e3a2dfdf6ff9ac5f867fe8486c6b9c09269f47827d63e8cd3ef59e",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "伏羲",
+   "capability": "order"
+  },
+  "prev": "5197c34842e3a2df",
+  "chain": "53bc3b8cc1ab2fc52f2f239de76a0f1945e8468a6ef30ffbbd73e21c0a760f94",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "伏羲",
+   "asset": "AxiomGateL3终审闸.py",
+   "operation": "ReleaseGate.promote_baseline(基线晋升)"
+  },
+  "prev": "53bc3b8cc1ab2fc5",
+  "chain": "5c417f8c74f307e3aed7333cdea165988d0723020736a8aa69e112d054027a83",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "后土",
+   "capability": "converge"
+  },
+  "prev": "5c417f8c74f307e3",
+  "chain": "0bca9cbcc4c2fd28ae03a20f6eeca2de953772e7b9516800cc9903453301b82c",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "后土",
+   "asset": "AxiomGateL3终审闸.py",
+   "operation": "ReleaseGate.review(上线终审)"
+  },
+  "prev": "0bca9cbcc4c2fd28",
+  "chain": "71f227c5a4a448ff2a5b0babe3b5259988b8a5304c0ac5ebc032e1a74be8ca8d",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "紫薇北极大帝",
+   "capability": "timebase"
+  },
+  "prev": "71f227c5a4a448ff",
+  "chain": "b6435b3c5862a77853660c8dbef7957753ff8a5673194d1f5c35b6072d4530dc",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "紫薇北极大帝",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SafetyLink.beat/check(心跳锁时)"
+  },
+  "prev": "b6435b3c5862a778",
+  "chain": "81709d292e4328e44448ccac9a15726f9e62463175ef23c17b40df60cbcceed0",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "西王母",
+   "capability": "rebalance"
+  },
+  "prev": "81709d292e4328e4",
+  "chain": "14adc6f5bbfe5844846bdab16f6a40710c633dbb37d6f63e7fe06854b14489a0",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "西王母",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor 风险窗口态势(调盈亏)"
+  },
+  "prev": "14adc6f5bbfe5844",
+  "chain": "f06f1521e00aec952d6df29a54e3bf558b32c0ef8109926b168e151773d6e87a",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "太阴月神",
+   "capability": "chronicle"
+  },
+  "prev": "f06f1521e00aec95",
+  "chain": "f1879d658a5acd60c3f231cf05fc98fa564b8f30189cf6cbc8e0b77ba076401f",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "太阴月神",
+   "asset": "五本哈希链台账",
+   "operation": "verify(验链沉淀)"
+  },
+  "prev": "f1879d658a5acd60",
+  "chain": "9cbb6f4e3a921ccbb4264c78acac496416cfe3bbf74e4c51d09e3ec8896443f5",
+  "at": "2026-11-29T13:24:24"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "羲和",
+   "capability": "discern"
+  },
+  "prev": "9cbb6f4e3a921ccb",
+  "chain": "b07767066007e06b47d652faee1a4ba87b5433b38255afd3908ef28fb89bf0be",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "羲和",
+   "asset": "AxiomGateL1准入闸.py",
+   "operation": "AdmissionGate.review"
+  },
+  "prev": "b07767066007e06b",
+  "chain": "b640c5849d6f1f1f9a4ae76819821621bff644188b512b966e9a8b785fc952c7",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "九天玄女",
+   "capability": "adjudicate"
+  },
+  "prev": "b640c5849d6f1f1f",
+  "chain": "5da6c6ce917e6c1f11bd86e531510a0535dc76484f7587bc1ed88cd990837e2f",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "九天玄女",
+   "asset": "AxiomGateLite裁决内核.py",
+   "operation": "AxiomLiteCore.decide"
+  },
+  "prev": "5da6c6ce917e6c1f",
+  "chain": "869cce075b92e6e49fab2267ed5312620bc9414901023b745de994c95004e77f",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "真武大帝",
+   "capability": "quarantine"
+  },
+  "prev": "869cce075b92e6e4",
+  "chain": "7e3fb6f23f86a487743a545d7a2dd763b948b8ed0735e874592f456bd8be24d3",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "真武大帝",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor.ingest_batch(冻结隔离)"
+  },
+  "prev": "7e3fb6f23f86a487",
+  "chain": "79ab557b5d1b269b7f4aaacc6ca045767e889dd3b2c65ef9e1c132d2b6d0d07e",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "女娲",
+   "capability": "heal"
+  },
+  "prev": "79ab557b5d1b269b",
+  "chain": "d5fe005b200d89818860bcc451b4feadd6fc5d1079d4b0aafbb36ad15d338dfd",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "女娲",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor.resume(解冻自愈)"
+  },
+  "prev": "d5fe005b200d8981",
+  "chain": "651ddcf14a542a53c14f69dd9fa99a9e15f356d66c8f75b6c69acb5203272173",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "伏羲",
+   "capability": "order"
+  },
+  "prev": "651ddcf14a542a53",
+  "chain": "e87bd93948fcbb9d2b8341341ad72a6de6722e0a01fbfdbbb3bd6057bfe4884b",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "伏羲",
+   "asset": "AxiomGateL3终审闸.py",
+   "operation": "ReleaseGate.promote_baseline(基线晋升)"
+  },
+  "prev": "e87bd93948fcbb9d",
+  "chain": "7a88e66b399b2909aabb5dd2f87f9547831b39abff85da902107c786d229c4ba",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "后土",
+   "capability": "converge"
+  },
+  "prev": "7a88e66b399b2909",
+  "chain": "1d96dd81480032161c0bb770c8e11e93e66b275a4ca0876b86dfa09f3ad867aa",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "后土",
+   "asset": "AxiomGateL3终审闸.py",
+   "operation": "ReleaseGate.review(上线终审)"
+  },
+  "prev": "1d96dd8148003216",
+  "chain": "b4959b6ce1ea974765745fadc7c8652f07896f8d894c78b702d48ffdb61428f1",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "紫薇北极大帝",
+   "capability": "timebase"
+  },
+  "prev": "b4959b6ce1ea9747",
+  "chain": "194160fff0c391560f24084674b6904cccef50b3b755991f77619d922e3b36f6",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "紫薇北极大帝",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SafetyLink.beat/check(心跳锁时)"
+  },
+  "prev": "194160fff0c39156",
+  "chain": "0d1d527aa44b521b39add451ef9b59f61196dcbedbe057e814f9c60b39c76ce3",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "西王母",
+   "capability": "rebalance"
+  },
+  "prev": "0d1d527aa44b521b",
+  "chain": "992d9c7e5931b71912dea9fd4f4ac8bb1129876310170db3ec8bb8273c5f63d9",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "西王母",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor 风险窗口态势(调盈亏)"
+  },
+  "prev": "992d9c7e5931b719",
+  "chain": "0c5fea0aa93d924f2eb701ff7c0fb0936e543d48e84f44bc88f7ab19d07905a4",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "太阴月神",
+   "capability": "chronicle"
+  },
+  "prev": "0c5fea0aa93d924f",
+  "chain": "441440b7c7b3e6a1a5da2c2b5ebd08b4bed659f3b74e5a2e5b39aa3f679079bb",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "太阴月神",
+   "asset": "五本哈希链台账",
+   "operation": "verify(验链沉淀)"
+  },
+  "prev": "441440b7c7b3e6a1",
+  "chain": "475bfec716e9915f9b62e4e38d734df0840be6606ac775a3a841a17ccf55d1f1",
+  "at": "2026-11-29T13:24:32"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "羲和",
+   "capability": "discern"
+  },
+  "prev": "475bfec716e9915f",
+  "chain": "0e9b9d57c49f9149e77ff447a2927eaeb2e3a01aef53914636daa09433067423",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "羲和",
+   "asset": "AxiomGateL1准入闸.py",
+   "operation": "AdmissionGate.review"
+  },
+  "prev": "0e9b9d57c49f9149",
+  "chain": "34e4beff35403be239d36319dbdb64d920d04e427f0e1fe7673649cadb73c415",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "九天玄女",
+   "capability": "adjudicate"
+  },
+  "prev": "34e4beff35403be2",
+  "chain": "4e1d3419fe86d967fa94758b312d6e5acbfb7f96f116dec59a16c2de96f7fbe3",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "九天玄女",
+   "asset": "AxiomGateLite裁决内核.py",
+   "operation": "AxiomLiteCore.decide"
+  },
+  "prev": "4e1d3419fe86d967",
+  "chain": "e0ddbfa3e47eeb1cdd44b6b6336b4184e412d78d7623243c86c0f3a9c89d4de0",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "真武大帝",
+   "capability": "quarantine"
+  },
+  "prev": "e0ddbfa3e47eeb1c",
+  "chain": "f2dd8d289e7f804ba5a779250e75ef9be9aab954d1ad4679b10feb57aa109a82",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "真武大帝",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor.ingest_batch(冻结隔离)"
+  },
+  "prev": "f2dd8d289e7f804b",
+  "chain": "b705cc49da21e5fd5940793867a8e1c5d478e46bab24c6ae05adc67d5a13c6dd",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "女娲",
+   "capability": "heal"
+  },
+  "prev": "b705cc49da21e5fd",
+  "chain": "c3c79c8a22b45ce258a37d1f2ce83d2f7dce4cd1fbab1da9442ee6546afb6032",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "女娲",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor.resume(解冻自愈)"
+  },
+  "prev": "c3c79c8a22b45ce2",
+  "chain": "aec464ab5b412da86ef797ffdba97fc38783cecc7cfe3b85400e4e499624a20d",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "伏羲",
+   "capability": "order"
+  },
+  "prev": "aec464ab5b412da8",
+  "chain": "13f78800aa9e79ca28bb03d3493873df9b753bd0667f443fc71fc3fea77199ab",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "伏羲",
+   "asset": "AxiomGateL3终审闸.py",
+   "operation": "ReleaseGate.promote_baseline(基线晋升)"
+  },
+  "prev": "13f78800aa9e79ca",
+  "chain": "f4459d63c5beca9155754a8381886200b43e63d4f66130c1ae743dea8b601866",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "后土",
+   "capability": "converge"
+  },
+  "prev": "f4459d63c5beca91",
+  "chain": "6ec939d769dea987068f9602828233a3e48b3ac2587f2888bc7af76ab1f87170",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "后土",
+   "asset": "AxiomGateL3终审闸.py",
+   "operation": "ReleaseGate.review(上线终审)"
+  },
+  "prev": "6ec939d769dea987",
+  "chain": "f5b30b95d00d1634df608947948cc1ad1a37975a64071141c77558be2df6cebc",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "紫薇北极大帝",
+   "capability": "timebase"
+  },
+  "prev": "f5b30b95d00d1634",
+  "chain": "12f4eca519a4ed328d00d16e68db358e17150db7291277f5c1312738c7352273",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "紫薇北极大帝",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SafetyLink.beat/check(心跳锁时)"
+  },
+  "prev": "12f4eca519a4ed32",
+  "chain": "08f13e68b207cb2228c3de8333f3c8d48a0828f45e9a8eeb48591ca121133e50",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "西王母",
+   "capability": "rebalance"
+  },
+  "prev": "08f13e68b207cb22",
+  "chain": "d5aebe9ff2b14fb40fe8715e05b4a814719b4560d6691c076e0b2dc150689433",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "西王母",
+   "asset": "AxiomGateL2过程监控闸.py",
+   "operation": "SidecarMonitor 风险窗口态势(调盈亏)"
+  },
+  "prev": "d5aebe9ff2b14fb4",
+  "chain": "b31d32665b83a8a62c2d55e5fcba979d644e8ebfa34952602c2cd2466cacd2cb",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind",
+  "data": {
+   "pivot": "太阴月神",
+   "capability": "chronicle"
+  },
+  "prev": "b31d32665b83a8a6",
+  "chain": "b6d167d575f023166c00bf9df1ea465378cc9c739b51811ace3e38d7bf8d7ebb",
+  "at": "2026-11-29T13:24:34"
+ },
+ {
+  "kind": "pivot_bind_real",
+  "data": {
+   "pivot": "太阴月神",
+   "asset": "五本哈希链台账",
+   "operation": "verify(验链沉淀)"
+  },
+  "prev": "b6d167d575f02316",
+  "chain": "a3dfd744d09e0abb8fb1803c34c3267b1831f12b16b35545ee897a6ddf26c937",
+  "at": "2026-11-29T13:24:34"
+ }
+]

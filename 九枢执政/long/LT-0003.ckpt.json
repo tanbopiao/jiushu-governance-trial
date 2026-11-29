@@ -1,0 +1,1 @@
+{"steps": {"admit": {"verdict": "ALLOW"}}, "events": [{"ts": 1795929873.0570643, "entity": "九枢长任务自测-失联标注", "kind": "admit", "source": "internal", "payload": {"verdict": "ALLOW", "token": "eyJjaGVja3NfZGln"}}], "artifact": null, "start_ts": 1795929873.0150104}

@@ -1,0 +1,77 @@
+[
+ {
+  "index": 0,
+  "time": "2026-11-29T13:24:22",
+  "event": "l3_review",
+  "payload": {
+   "model_version": "v1.1",
+   "verdict": "PASS",
+   "degraded": false,
+   "reasons": [],
+   "baseline": "v1.0"
+  },
+  "prev_hash": "GENESIS",
+  "hash": "ad07398e2a2447a6ab5a454f89236ff319235a8eeee9422966f76adde58b4f09"
+ },
+ {
+  "index": 1,
+  "time": "2026-11-29T13:24:22",
+  "event": "l3_baseline_promoted",
+  "payload": {
+   "model_version": "v1.1",
+   "baseline_digest": "ddcede76e2d0747c"
+  },
+  "prev_hash": "ad07398e2a2447a6ab5a454f89236ff319235a8eeee9422966f76adde58b4f09",
+  "hash": "2a2932eb2748df76a8d7be40be094016d88cdc1ac82e336b4f938ead55168fde"
+ },
+ {
+  "index": 2,
+  "time": "2026-11-29T13:24:31",
+  "event": "l3_review",
+  "payload": {
+   "model_version": "v1.1",
+   "verdict": "PASS",
+   "degraded": false,
+   "reasons": [],
+   "baseline": "v1.0"
+  },
+  "prev_hash": "2a2932eb2748df76a8d7be40be094016d88cdc1ac82e336b4f938ead55168fde",
+  "hash": "9a3dd2c867c6e6658768e2f17ea9f6bd60c6b392d1004e27af847e38dd73a343"
+ },
+ {
+  "index": 3,
+  "time": "2026-11-29T13:24:31",
+  "event": "l3_baseline_promoted",
+  "payload": {
+   "model_version": "v1.1",
+   "baseline_digest": "ddcede76e2d0747c"
+  },
+  "prev_hash": "9a3dd2c867c6e6658768e2f17ea9f6bd60c6b392d1004e27af847e38dd73a343",
+  "hash": "a423953e52dcb8e6325be63ae571cec091f49cf9c31d02f55a673537e2120e7b"
+ },
+ {
+  "index": 4,
+  "time": "2026-11-29T13:24:42",
+  "event": "l3_review",
+  "payload": {
+   "model_version": "v1.1",
+   "verdict": "PASS",
+   "degraded": false,
+   "reasons": [],
+   "baseline": "v1.0"
+  },
+  "prev_hash": "a423953e52dcb8e6325be63ae571cec091f49cf9c31d02f55a673537e2120e7b",
+  "hash": "fa2e756e9b865c045a35505deede759ddb0445212863352c3bf5414d94052365"
+ },
+ {
+  "index": 5,
+  "time": "2026-11-29T13:24:42",
+  "event": "l3_baseline_promoted",
+  "payload": {
+   "model_version": "v1.1",
+   "baseline_digest": "ddcede76e2d0747c"
+  },
+  "prev_hash": "fa2e756e9b865c045a35505deede759ddb0445212863352c3bf5414d94052365",
+  "hash": "b09f1366199e5bf74e98997ad01feff78ed441962bbf5f0f29064abca7523888"
+ }
+]

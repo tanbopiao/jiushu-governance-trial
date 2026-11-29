@@ -1,0 +1,50 @@
+[
+ {
+  "index": 0,
+  "time": "2026-11-29T13:24:14",
+  "event": "l1_admission",
+  "payload": {
+   "task_id": "九枢长任务自测-慢工正例",
+   "verdict": "ALLOW",
+   "checks_digest": "064f1e9bedf6bacd"
+  },
+  "prev_hash": "GENESIS",
+  "hash": "c53a55b67df19cc0785a513fcf9c08a611c30903db5f5b4193fb91fc40b70f56"
+ },
+ {
+  "index": 1,
+  "time": "2026-11-29T13:24:23",
+  "event": "l1_admission",
+  "payload": {
+   "task_id": "九枢长任务自测-断点续跑",
+   "verdict": "ALLOW",
+   "checks_digest": "064f1e9bedf6bacd"
+  },
+  "prev_hash": "c53a55b67df19cc0785a513fcf9c08a611c30903db5f5b4193fb91fc40b70f56",
+  "hash": "d5a7abe4aa2376bbfa8387c28a69b068e408e0e4cbd7c7dd408d180bec27339a"
+ },
+ {
+  "index": 2,
+  "time": "2026-11-29T13:24:33",
+  "event": "l1_admission",
+  "payload": {
+   "task_id": "九枢长任务自测-失联标注",
+   "verdict": "ALLOW",
+   "checks_digest": "064f1e9bedf6bacd"
+  },
+  "prev_hash": "d5a7abe4aa2376bbfa8387c28a69b068e408e0e4cbd7c7dd408d180bec27339a",
+  "hash": "8c67dbd7de5f389c303c114b5319b6a36e2948e112770a770c2d5211c1e31966"
+ },
+ {
+  "index": 3,
+  "time": "2026-11-29T13:24:34",
+  "event": "l1_admission",
+  "payload": {
+   "task_id": "九枢长任务自测-活工位拒续跑",
+   "verdict": "ALLOW",
+   "checks_digest": "064f1e9bedf6bacd"
+  },
+  "prev_hash": "8c67dbd7de5f389c303c114b5319b6a36e2948e112770a770c2d5211c1e31966",
+  "hash": "c71016285e5a68da33d25417e0155874ec111105d481769c5dcb1da1920c86d5"
+ }
+]
