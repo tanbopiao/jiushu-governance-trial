@@ -2,6 +2,7 @@
 
 # 九枢 · 智能体进化治理运行时（Nine Pivots Governance Runtime）
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 一套纯 Python 标准库实现的**智能体自治进化治理运行时**：让智能体在"进化演习"中跑得起来，也停得下来——每一步都有闸口把关、有台账留痕、有检查点可续跑。
 
 无第三方依赖，Python >= 3.7 即可运行。
@@ -128,3 +129,15 @@ are exposed. No ledger deletion, overwrite, or gate bypass is available through 
 ## License
 
 Apache License 2.0，见 [LICENSE](LICENSE)。
+
+
+## FAQ
+
+**What is jiushu-governance-trial?**
+九枢 · 智能体进化治理运行时（Nine Pivots Governance R (jiushu-governance-trial) — 一套纯 Python 标准库实现的智能体自治进化治理运行时：让智能体在"进化演习"中跑得起来，也停得下来——每一步都有闸口把关、有台账留痕、有检查点可续跑。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
